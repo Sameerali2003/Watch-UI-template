@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lumina X - The Future of Time</title>
+    <meta name="description" content="Experience the next generation of smart wearables with Lumina X.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Cursor follower -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">LUMINA <span class="accent">X</span></div>
+        <ul class="nav-links">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#specs">Specs</a></li>
+            <li><a href="#vision">Vision</a></li>
+        </ul>
+        <div class="nav-actions">
+            <a href="#" class="btn btn-secondary"><i class="fas fa-search"></i></a>
+            <a href="#" class="btn btn-secondary"><i class="fas fa-shopping-bag"></i></a>
+            <a href="#" class="btn btn-primary">Pre-Order</a>
+        </div>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h4 class="overline">Next Gen Wearable</h4>
+                <h1 class="hero-title">Defy <br> <span class="text-gradient">Gravity.</span></h1>
+                <p class="hero-description">
+                    The Lumina X connects you to your digital life with zero latency.
+                    Experience the weightlessness of pure technology wrapped in aerospace-grade titanium.
+                </p>
+                <div class="hero-btns">
+                    <a href="#" class="btn btn-primary glow-effect">Buy Now $499</a>
+                    <a href="#features" class="btn btn-outline">Explore Features</a>
+                </div>
+                <div class="stats-row">
+                    <div class="stat">
+                        <span class="stat-value">60h</span>
+                        <span class="stat-label">Battery</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">5G</span>
+                        <span class="stat-label">Connectivity</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-value">8K</span>
+                        <span class="stat-label">Display</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-circle"></div>
+                <img src="assets/hero-watch.png" alt="Lumina X Smart Watch" class="hero-img">
+                <div class="floating-ui ui-1">
+                    <i class="fas fa-heartbeat"></i> <span>98 BPM</span>
+                </div>
+                <div class="floating-ui ui-2">
+                    <i class="fas fa-map-marker-alt"></i> <span>Tokyo, JP</span>
+                </div>
+            </div>
+        </div>
+        <!-- Background Particles Container for Anime.js -->
+        <div id="particles-container"></div>
+    </header>
+
+    <!-- Marquee -->
+    <div class="marquee-container">
+        <div class="marquee-content">
+            FUTURE &bull; DESIGN &bull; INNOVATION &bull; SPEED &bull; PRECISION &bull; LUMINA X &bull;
+            FUTURE &bull; DESIGN &bull; INNOVATION &bull; SPEED &bull; PRECISION &bull; LUMINA X &bull;
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Beyond <span class="text-gradient">Limits</span></h2>
+                <p class="section-subtitle">Engineered to surpass every expectation.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card glass-card">
+                    <div class="icon-box">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Hyper Warp Charging</h3>
+                    <p>0 to 100% in just 15 minutes. Powered by graphene battery technology.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="icon-box">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>Titanium Shield</h3>
+                    <p>Aerospace-grade body that resists scratches, drops, and extreme pressure.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="icon-box">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Neural Core AI</h3>
+                    <p>Adaptive OS that learns your habits and optimizes battery and apps automatically.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="icon-box">
+                        <i class="fas fa-water"></i>
+                    </div>
+                    <h3>Deep Dive Rated</h3>
+                    <p>Water-resistant up to 100 meters. Perfect for professional divers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Parallax / Showcase Section -->
+    <section id="showcase" class="showcase">
+        <div class="showcase-content">
+            <h2 class="text-gradient">Immersive Display</h2>
+            <p>The retina-shattering 8k OLED panel curves seamlessly around your wrist.</p>
+            <a href="#specs" class="btn btn-primary">See Specs</a>
+        </div>
+        <div class="showcase-overlay"></div>
+    </section>
+
+    <!-- Vision Section -->
+    <section id="vision" class="vision-section">
+        <div class="container vision-container">
+            <div class="vision-image">
+                <img src="assets/vision-lifestyle.png" alt="Lumina X in Action" class="vision-img">
+                <div class="vision-overlay"></div>
+            </div>
+            <div class="vision-content">
+                <h4 class="overline">The Vision</h4>
+                <h2 class="section-title">Seamlessly <br> <span class="text-gradient">Integrated</span></h2>
+                <p>
+                    Lumina X isn't just a watch; it's an extension of your own nervous system.
+                    With our proprietary neural-link interface, control your digital world with thought alone.
+                    The holographic projection system allows you to view 3D maps, messages, and media in open space.
+                </p>
+                <ul class="vision-list">
+                    <li><i class="fas fa-check-circle"></i> <span>Holographic Projection</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Thought-Control Interface</span></li>
+                    <li><i class="fas fa-check-circle"></i> <span>Bio-metric Security</span></li>
+                </ul>
+                <a href="#" class="btn btn-outline" style="margin-top: 30px;">Read the Whitepaper</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Specs Section -->
+    <section id="specs" class="specs-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2 class="section-title">Technical <span class="text-gradient">Specifications</span></h2>
+                <p>Precision engineering meets quantum computing.</p>
+            </div>
+
+            <div class="specs-container">
+                <div class="specs-column">
+                    <div class="spec-item">
+                        <h4>Dimensions</h4>
+                        <p>44mm x 38mm x 9mm</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Weight</h4>
+                        <p>28g (Titanium Case)</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Display</h4>
+                        <p>2.1" LTPO OLED Always-On Retina</p>
+                    </div>
+                </div>
+                <div class="specs-column">
+                    <div class="spec-item">
+                        <h4>Processor</h4>
+                        <p>Lumina Q1 Quantum Chip</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Connectivity</h4>
+                        <p>5G, Wi-Fi 6E, Bluetooth 5.3</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Sensors</h4>
+                        <p>SpO2, ECG, Temp, Neural-Link</p>
+                    </div>
+                </div>
+                <div class="specs-column">
+                    <div class="spec-item">
+                        <h4>Battery</h4>
+                        <p>Up to 60h (Normal Use)</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Water Resistance</h4>
+                        <p>100m (ISO 22810:2010)</p>
+                    </div>
+                    <div class="spec-item">
+                        <h4>Compatibility</h4>
+                        <p>iOS, Android, Lumina OS</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Defy Gravity?</h2>
+            <p>Join the revolution. Stocks are limited for the first batch.</p>
+            <button class="btn btn-primary glow-effect open-modal-btn">Pre-Order Now</button>
+        </div>
+    </section>
+
+    <!-- Pre-Order Modal -->
+    <div class="modal-backdrop" id="preorder-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Reserve Lumina X</h3>
+                <button class="close-modal"><i class="fas fa-times"></i></button>
+            </div>
+            <form class="preorder-form">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" placeholder="John Doe" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="john@example.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="model">Select Model</label>
+                    <select id="model">
+                        <option value="titanium-black">Titanium Black ($499)</option>
+                        <option value="ceramic-white">Ceramic White ($549)</option>
+                        <option value="gold-edition">Gold Edition ($999)</option>
+                    </select>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Complete Reservation</button>
+                <p class="form-note">You won't be charged until shipping.</p>
+            </form>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">LUMINA <span class="accent">X</span></div>
+            <div class="footer-links">
+                <a href="#">Support</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+                <a href="#">Contact</a>
+            </div>
+            <div class="socials">
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Lumina Tech. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <!-- Anime.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
